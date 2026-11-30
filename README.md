@@ -11,14 +11,14 @@
       <img src="https://github.com/passerwow/strava-fit-push/actions/workflows/build-android.yml/badge.svg" alt="Build Android APK" />
     </a>
     <img src="https://img.shields.io/badge/Android-arm64--v8a-3DDC84?logo=android&logoColor=white" alt="Android arm64-v8a" />
-    <img src="https://img.shields.io/badge/APK-~9.4%20MB-1F2937" alt="APK Size ~9.4 MB" />
+    <img src="https://img.shields.io/badge/APK-~9.0%20MB-1F2937" alt="APK Size ~9.0 MB" />
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License GPL-3.0" />
     </a>
   </p>
 </div>
 
-**Strava 传轨 (FIT Push)** 是一款专为 Android 打造的运动轨迹上传助手，支持直接导入本地 `.fit`、`.gpx`、`.tcx` 文件或接管系统分享，提供 **中国大陆偏移纠偏与地图实时预览**、**盘位自动扫描 + SHA-256 查重/屏蔽** 以及 **WebView 免订阅直传**，安装包仅约 **9.4 MB**。
+**Strava 传轨 (FIT Push)** 是一款专为 Android 打造的运动轨迹上传助手，支持直接导入本地 `.fit`、`.gpx`、`.tcx` 文件或接管系统分享，提供 **中国大陆偏移纠偏与地图实时预览**、**盘位自动扫描 + SHA-256 查重/屏蔽** 以及 **WebView 免订阅直传**，安装包仅约 **9.0 MB**。
 
 ---
 
@@ -54,7 +54,7 @@
 - **本地 JSON 备份与恢复**：
   - 支持将扫描盘位、自动扫描开关、默认纠偏、默认图层、外观主题及已上传/屏蔽指纹导出为单一 JSON 文件，并在更换设备或重装后选择 **合并** 或 **覆盖** 恢复。
   - **严格脱敏**：备份文件不包含任何 Strava 账号凭证、API Secret、OAuth Token 或 WebView Cookie。
-- **极致轻量化**：仅保留 Android 核心模块并启用 R8 混淆、资源压缩与分 ABI 打包，arm64-v8a Release APK 体积约 **9.4 MB**。
+- **极致轻量化**：仅保留 Android 核心模块并启用 R8 混淆、资源压缩与分 ABI 打包，arm64-v8a Release APK 体积约 **9.0 MB**。
 
 ---
 

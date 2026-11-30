@@ -1,7 +1,7 @@
 name: strava_auto
 description: "Strava 传轨 (FIT Push) — 轻量级 Android Strava 轨迹上传与坐标纠偏工具"
 publish_to: 'none'
-version: 1.0.5+15
+version: 1.0.0+16
 
 environment:
   sdk: ^3.11.0
@@ -37,7 +37,7 @@ flutter_launcher_icons:
   min_sdk_android: 21
   adaptive_icon_background: "#FC4C02"
   adaptive_icon_foreground: "assets/icon.png"
-  adaptive_icon_foreground_inset: 8
+  adaptive_icon_foreground_inset: 0
 
 flutter:
   uses-material-design: true
